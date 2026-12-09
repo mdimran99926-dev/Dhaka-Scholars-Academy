@@ -9,7 +9,7 @@ import {
   StudentResult,
 } from '../types/academy';
 
-export const HERO_CAMPUS_IMAGE = '/src/assets/images/hero_academy_campus_1796808012516.jpg';
+export const HERO_CAMPUS_IMAGE = 'assets/images/hero_academy_campus_1796808012516.jpg';
 
 export const CATEGORY_LABELS: Record<CourseCategory, { en: string; bn: string }> = {
   all: { en: 'All Programs', bn: 'সকল প্রোগ্রাম' },
@@ -34,7 +34,7 @@ export const MENTORS: Mentor[] = [
     subjectArea: { en: 'Physics & Applied Mechanics', bn: 'পদার্থবিজ্ঞান ও ফলিত বলবিদ্যা' },
     credentials: { en: 'PhD in Physics (BUET), BSc & MSc (DU)', bn: 'পিএইচডি (বুয়েট), বিএসসি ও এমএসসি (ঢাবি)' },
     experienceYears: 17,
-    photoUrl: '/src/assets/images/mentor_dr_rahman_1796808012572.jpg',
+    photoUrl: 'assets/images/mentor_dr_rahman_1796808012572.jpg',
     bio: {
       en: 'Mentored over 4,200 HSC and BUET engineering candidates with concept-first problem solving and structured weekly board assessments.',
       bn: 'ধারণাভিত্তিক সমস্যা সমাধান ও সাপ্তাহিক বোর্ড-মান পরীক্ষার মাধ্যমে ৪,২০০+ এইচএসসি ও বুয়েট ভর্তি পরীক্ষার্থীকে দিকনির্দেশনা দিয়েছেন।',
@@ -47,7 +47,7 @@ export const MENTORS: Mentor[] = [
     subjectArea: { en: 'IELTS Academic & Spoken Fluency', bn: 'আইইএলটিএস একাডেমিক ও স্পোকেন ইংলিশ' },
     credentials: { en: 'MA in ELT (University of Dhaka), IELTS Band 8.5', bn: 'এমএ ইন ইএলটি (ঢাকা বিশ্ববিদ্যালয়), আইইএলটিএস ব্যান্ড ৮.৫' },
     experienceYears: 12,
-    photoUrl: '/src/assets/images/mentor_farhana_ahmed_1796808013555.jpg',
+    photoUrl: 'assets/images/mentor_farhana_ahmed_1796808013555.jpg',
     bio: {
       en: 'Specializes in academic writing coherence, phonetic fluency, and diagnostic speaking mock evaluations for higher-study applicants.',
       bn: 'উচ্চশিক্ষা প্রার্থীদের একাডেমিক রাইটিং, উচ্চারণ দক্ষতা ও বাস্তবধর্মী স্পিকিং মক টেস্ট মূল্যায়নে বিশেষজ্ঞ।',
@@ -60,7 +60,7 @@ export const MENTORS: Mentor[] = [
     subjectArea: { en: 'Full-Stack Web, Python & SQL Analytics', bn: 'ফুল-স্ট্যাক ওয়েব, পাইথন ও এসকিউএল অ্যানালিটিক্স' },
     credentials: { en: 'MSc in CSE (NSU), Ex-Staff Engineer', bn: 'এমএসসি ইন সিএসই (এনএসইউ), প্রাক্তন স্টাফ ইঞ্জিনিয়ার' },
     experienceYears: 9,
-    photoUrl: '/src/assets/images/mentor_tanvir_hasan_1796808013249.jpg',
+    photoUrl: 'assets/images/mentor_tanvir_hasan_1796808013249.jpg',
     bio: {
       en: 'Guides university graduates and early-career engineers through production-grade web architecture, SQL modeling, and portfolio code reviews.',
       bn: 'বিশ্ববিদ্যালয় স্নাতক ও নবীন প্রকৌশলীদের প্রোডাকশন-মানের ওয়েব আর্কিটেকচার, এসকিউএল ও প্রজেক্ট কোড রিভিউতে প্রশিক্ষণ দেন।',
@@ -73,7 +73,7 @@ export const MENTORS: Mentor[] = [
     subjectArea: { en: 'Organic Chemistry & Medical Biology', bn: 'জৈব রসায়ন ও মেডিকেল জীববিজ্ঞান' },
     credentials: { en: 'MBBS (Dhaka Medical College), BCS (Health)', bn: 'এমবিবিএস (ঢাকা মেডিকেল কলেজ), বিসিএস (স্বাস্থ্য)' },
     experienceYears: 11,
-    photoUrl: '/src/assets/images/mentor_nusrat_jahan_1796808014289.jpg',
+    photoUrl: 'assets/images/mentor_nusrat_jahan_1796808014289.jpg',
     bio: {
       en: 'Known for high-retention textbook mapping, rapid MCQ elimination frameworks, and daily OMR evaluation drills for DMC aspirants.',
       bn: 'মূল পাঠ্যবই বিশ্লেষণ, দ্রুত এমসিকিউ সমাধান কৌশল এবং দৈনিক ওএমআর অনুশীলনের জন্য মেডিকেল ভর্তি পরীক্ষার্থীদের কাছে পরিচিত।',
@@ -148,7 +148,7 @@ export const COURSES: Course[] = [
       },
     ],
     demoVideo: {
-      thumbnailUrl: '/src/assets/images/video_thumb_hsc_physics_1796808322118.jpg',
+      thumbnailUrl: 'assets/images/video_thumb_hsc_physics_1796808322118.jpg',
       durationLabel: '18:40',
       durationSeconds: 1120,
       title: {
@@ -252,7 +252,7 @@ export const COURSES: Course[] = [
       },
     ],
     demoVideo: {
-      thumbnailUrl: '/src/assets/images/video_thumb_buet_engineering_1796808321528.jpg',
+      thumbnailUrl: 'assets/images/video_thumb_buet_engineering_1796808321528.jpg',
       durationLabel: '22:15',
       durationSeconds: 1335,
       title: {
@@ -356,7 +356,7 @@ export const COURSES: Course[] = [
       },
     ],
     demoVideo: {
-      thumbnailUrl: '/src/assets/images/video_thumb_medical_biology_1796808324524.jpg',
+      thumbnailUrl: 'assets/images/video_thumb_medical_biology_1796808324524.jpg',
       durationLabel: '19:30',
       durationSeconds: 1170,
       title: {
@@ -460,7 +460,7 @@ export const COURSES: Course[] = [
       },
     ],
     demoVideo: {
-      thumbnailUrl: '/src/assets/images/video_thumb_fullstack_code_1796808324564.jpg',
+      thumbnailUrl: 'assets/images/video_thumb_fullstack_code_1796808324564.jpg',
       durationLabel: '24:10',
       durationSeconds: 1450,
       title: {
@@ -559,7 +559,7 @@ export const COURSES: Course[] = [
       },
     ],
     demoVideo: {
-      thumbnailUrl: '/src/assets/images/video_thumb_data_analytics_1796808324828.jpg',
+      thumbnailUrl: 'assets/images/video_thumb_data_analytics_1796808324828.jpg',
       durationLabel: '16:50',
       durationSeconds: 1010,
       title: {
@@ -659,7 +659,7 @@ export const COURSES: Course[] = [
       },
     ],
     demoVideo: {
-      thumbnailUrl: '/src/assets/images/video_thumb_ielts_english_1796808322869.jpg',
+      thumbnailUrl: 'assets/images/video_thumb_ielts_english_1796808322869.jpg',
       durationLabel: '15:20',
       durationSeconds: 920,
       title: {
