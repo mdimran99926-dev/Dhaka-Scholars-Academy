@@ -10,6 +10,7 @@ import { LearningMethodSection } from './components/LearningMethodSection';
 import { NoticeBoardSection } from './components/NoticeBoardSection';
 import { SyllabusModal } from './components/SyllabusModal';
 import { VideoPreviewModal } from './components/VideoPreviewModal';
+import { WhatsAppFloatingButton } from './components/WhatsAppFloatingButton';
 import { BATCH_SCHEDULES } from './data/academyData';
 import { BatchSchedule, Course, Language } from './types/academy';
 
@@ -126,6 +127,8 @@ export default function App() {
         onViewSyllabus={handleOpenSyllabusFromVideo}
         onEnroll={handleEnrollCourse}
       />
+
+      <WhatsAppFloatingButton lang={lang} />
     </div>
   );
 }
